@@ -43,6 +43,7 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
 
     0x06FC: Item Reserve
 
+    0x0724: Score / 10 (16-bit Big Endian)
     0x0726: Coins collected?
     0x0727: Current Character
     0x0728: World-e Map - Mario X position
