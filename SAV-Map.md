@@ -41,8 +41,9 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
     0x06B9: Mario Clear Flags
     0x06C3: Luigi Clear Flags
 
-    0x06FC: Item Reserve
+    0x06FC: Item Reserve (36 items max)
 
+    0x0720: Panels (1 byte each)
     0x0724: Score / 10 (16-bit Big Endian)
     0x0726: Coins collected?
     0x0727: Current Character
