@@ -14,7 +14,7 @@ Checksum :
 Sum up every Bytes that are in each sections (even Section Name) and those two bytes after the Section name is the total sums in 16 bits Little Endian (Obviously, these do not count in the sums).
 
 ---
-    Main Data:
+    Main World-e Data:
     0x0000: "SMA4MW?0"
     0x0008: Checksum-16 of entire block
     
@@ -37,6 +37,12 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
     0x06B0: Playable Level Flags (1 bit per flag, 72 flags) (also used to count Level Cards on file select screen)
     0x06B9: Mario Clear Flags
     0x06C3: Luigi Clear Flags
+
+    0x0727: Current Character
+    0x0728: World-e Map - Mario X position
+    0x072A: World-e Map - Luigi X position
+    0x072C: World-e Map - Mario Y position
+    0x072E: World-e Map - Luigi Y position
     
     0x0740: e-Level Number/Icon/Category Data (16 bits per level)
     XXXXXYYYYYZZZZZZ
