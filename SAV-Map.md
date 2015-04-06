@@ -17,6 +17,9 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
     Main World-e Data:
     0x0000: "SMA4MW?0"
     0x0008: Checksum-16 of entire block
+
+    0x0020: Total number of coins collected
+    0x002A: Number of lives
     
     0x0030: Advance Coin data (1 byte per level)
     Binary:
@@ -38,6 +41,9 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
     0x06B9: Mario Clear Flags
     0x06C3: Luigi Clear Flags
 
+    0x06FC: Item Reserve
+
+    0x0726: Coins collected?
     0x0727: Current Character
     0x0728: World-e Map - Mario X position
     0x072A: World-e Map - Luigi X position
