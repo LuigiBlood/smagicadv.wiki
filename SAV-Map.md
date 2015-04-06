@@ -20,9 +20,11 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
 
     0x000C: Mario Bros. Score
     0x0010: Mario Bros. P=??
-    0x0014: Super Mario Advance 4 Score
+    0x0014: Super Mario Advance 4 Score / 10
 
     0x0020: Total number of coins collected
+
+    0x0029: Current unfinished Level Card ID
     0x002A: Number of lives
     0x002E: Mario's Current Powerup
     0x002F: Luigi's Current Powerup
