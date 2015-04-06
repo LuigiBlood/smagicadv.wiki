@@ -18,8 +18,14 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
     0x0000: "SMA4MW?0"
     0x0008: Checksum-16 of entire block
 
+    0x000C: Mario Bros. Score
+    0x0010: Mario Bros. P=??
+    0x0014: Super Mario Advance 4 Score
+
     0x0020: Total number of coins collected
     0x002A: Number of lives
+    0x002E: Mario's Current Powerup
+    0x002F: Luigi's Current Powerup
     
     0x0030: Advance Coin data (1 byte per level)
     Binary:
