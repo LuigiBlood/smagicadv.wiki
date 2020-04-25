@@ -22,7 +22,7 @@ Sum up every Bytes that are in each sections (even Section Name) and those two b
     0x0010: Mario Bros. P=??
     0x0014: Super Mario Advance 4 Score / 10
 
-    0x001A: Level Card Access (Europe)
+    0x001A: e-Reader Enable Flag (Europe) [00 = Disabled, FF = Enabled]
 
     0x0020: Total number of coins collected
 
